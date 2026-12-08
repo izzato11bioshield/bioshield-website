@@ -21,32 +21,28 @@ import MobileHome from "./MobileHome";
 
 const updates = [
   {
-    date: "May 28, 2025",
-    text: "Initial coating validation program launched.",
+    date: "Dec 8, 2026",
+    text: "BioShield presents at Iowa State University Startup Factory Demo Day.",
   },
   {
-    date: "May 24, 2025",
-    text: "Discussions underway with industrial pilot partners.",
+    date: "Dec 5, 2026",
+    text: "New York marina pilot project pending.",
   },
   {
-    date: "May 20, 2025",
-    text: "Hydrogel formulation testing completed.",
+    date: "Dec 3, 2026",
+    text: "Florida pilot project currently underway.",
   },
   {
-    date: "May 16, 2025",
-    text: "BioShield joins Iowa innovation ecosystem.",
+    date: "May 18, 2026",
+    text: "BioShield accepted into Iowa State University Startup Factory.",
+  },
+  {
+    date: "May 15, 2025",
+    text: "BioShield selected for the NSF Convergence Accelerator.",
   },
   {
     date: "May 12, 2025",
     text: "Pilot application process now open.",
-  },
-  {
-    date: "May 8, 2025",
-    text: "Cross-linking chemistry platform expanded.",
-  },
-  {
-    date: "May 4, 2025",
-    text: "New corrosion performance data collected.",
   },
   {
     date: "Apr 30, 2025",
@@ -55,10 +51,6 @@ const updates = [
   {
     date: "Apr 26, 2025",
     text: "Investor outreach program initiated.",
-  },
-  {
-    date: "Apr 22, 2025",
-    text: "BioShield accepted into ISURP at Iowa State University.",
   },
 ];
 
